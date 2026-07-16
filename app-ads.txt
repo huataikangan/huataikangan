@@ -1,0 +1,3 @@
+# app-ads.txt for Beijing Huatai Kang'an Technology
+# This file can be used for app-ads.txt validation if needed
+# Currently no app store apps are registered
